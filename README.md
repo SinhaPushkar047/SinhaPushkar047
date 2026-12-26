@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 # Hey, I'm Pushkar Kumar Sinha 👋
 
@@ -7,13 +7,15 @@
 *I build intelligent applications with LLMs, retrieval systems, and agentic workflows.*
 
 <p>
-  <a href="https://github.com/SinhaPushkar047"><img src="https://img.shields.io/badge/GitHub-SinhaPushkar047-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://github.com/SinhaPushkar047" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-SinhaPushkar047-181717?style=for-the-badge&logo=github" /></a>
   <a href="mailto:sinhapushkar047@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/sinhapushkar047/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Pushkar_Sinha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 </div>
 
 ---
+
 ## 👨‍💻 About Me
 
 - 🎓 Pursuing **B.Tech in Electronics and Communication Engineering** at **NIT Jamshedpur** (2025–2029).
@@ -23,6 +25,7 @@
 - 📊 Working on ML models, Computer Vision, NLP, and LLM evaluation.
 - 💻 Practicing **Data Structures & Algorithms** and **Competitive Programming**.
 - 📚 Coursework: Advanced Calculus, Linear Algebra, Probability & Stochastic Processes, Introduction to Machine Learning, Signals & Systems, Analog & Digital Electronics.
+
 ---
 
 ## 🧰 Tech Stack
@@ -30,13 +33,22 @@
 <div align="center">
 
 ### Languages & Development
+
+<a href="https://skillicons.dev" target="_blank" rel="noopener noreferrer">
 <img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,react,tailwind,nodejs,expressjs,fastapi" />
+</a>
 
 ### ML, Deep Learning & GenAI
+
+<a href="https://skillicons.dev" target="_blank" rel="noopener noreferrer">
 <img src="https://skillicons.dev/icons?i=numpy,pytorch,tensorflow,opencv,huggingface" />
+</a>
 
 ### Backend, Databases & Tools
+
+<a href="https://skillicons.dev" target="_blank" rel="noopener noreferrer">
 <img src="https://skillicons.dev/icons?i=docker,postgres,git,github,vscode,vercel" />
+</a>
 
 </div>
 
@@ -110,21 +122,31 @@ A project space for computer vision experiments and image-based analysis.
 
 <div align="center">
 
+<a href="https://github-stats-extended.vercel.app/api?username=SinhaPushkar047&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" target="_blank" rel="noopener noreferrer">
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=SinhaPushkar047&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+</a>
+
+<a href="https://github-stats-extended.vercel.app/api/top-langs/?username=SinhaPushkar047&layout=compact&theme=github_dark&hide_border=true" target="_blank" rel="noopener noreferrer">
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SinhaPushkar047&layout=compact&theme=github_dark&hide_border=true" />
+</a>
 
+<a href="https://streak-stats.demolab.com?user=SinhaPushkar047&theme=github-dark-blue&hide_border=true" target="_blank" rel="noopener noreferrer">
 <img src="https://streak-stats.demolab.com?user=SinhaPushkar047&theme=github-dark-blue&hide_border=true" />
+</a>
 
+<a href="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SinhaPushkar047&theme=github-compact&hide_border=true" target="_blank" rel="noopener noreferrer">
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SinhaPushkar047&theme=github-compact&hide_border=true" />
+</a>
 
 </div>
+
 ---
 
 ## 🏆 Coding Profiles
 
 <p>
-  <a href="https://codeforces.com/profile/SilentVector"><img src="https://img.shields.io/badge/Codeforces-SilentVector-1F8ACB?style=for-the-badge&logo=codeforces" /></a>
-  <a href="https://leetcode.com/u/SilentVector/"><img src="https://img.shields.io/badge/LeetCode-SilentVector-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://codeforces.com/profile/SilentVector" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Codeforces-SilentVector-1F8ACB?style=for-the-badge&logo=codeforces" /></a>
+  <a href="https://leetcode.com/u/SilentVector/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LeetCode-SilentVector-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 </p>
 
 ---
@@ -133,9 +155,11 @@ A project space for computer vision experiments and image-based analysis.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-SinhaPushkar047-181717?style=flat-square&logo=github)](https://github.com/SinhaPushkar047)
-[![Email](https://img.shields.io/badge/Email-sinhapushkar047%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sinhapushkar047@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pushkar_Sinha-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sinhapushkar047/)
+<a href="https://github.com/SinhaPushkar047" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-SinhaPushkar047-181717?style=flat-square&logo=github" /></a>
+
+<a href="mailto:sinhapushkar047@gmail.com"><img src="https://img.shields.io/badge/Email-sinhapushkar047%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+
+<a href="https://www.linkedin.com/in/sinhapushkar047/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Pushkar_Sinha-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
 
 <br/>
 
