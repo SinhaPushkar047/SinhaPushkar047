@@ -2,7 +2,7 @@
 
 # Hey, I'm Pushkar Kumar Sinha 👋
 
-### AI / ML Engineer in the making · Generative AI · Agentic AI
+### Electronics and Communication UnderGrad @ NIT Jamshedpur
 
 *I build intelligent applications with LLMs, retrieval systems, and agentic workflows.*
 
