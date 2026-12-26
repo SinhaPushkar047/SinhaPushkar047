@@ -163,6 +163,10 @@ A project space for computer vision experiments and image-based analysis.
 
 <br/>
 
-*Always learning. Always building. 🚀*
+<div align="center">
+
+*If you fall in battle, you attain heaven; if you win, you conquer the earth.*
+
+**— Bhagavad Gita 2.37**
 
 </div>
