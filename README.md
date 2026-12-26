@@ -14,16 +14,15 @@
 </div>
 
 ---
-
 ## 👨‍💻 About Me
 
 - 🎓 Pursuing **B.Tech in Electronics and Communication Engineering** at **NIT Jamshedpur** (2025–2029).
 - 🤖 Focused on **Machine Learning, Deep Learning, Generative AI, and Agentic AI**.
 - 🧩 Building LLM applications with **RAG, LangChain, LangGraph, tool calling, and MCP**.
-- 📊 Exploring ML model development, computer vision, NLP, and LLM evaluation.
-- 💻 Practicing **Data Structures & Algorithms** and Competitive Programming.
+- 🌐 Developing web applications using **HTML, CSS, JavaScript, React, Node.js, and backend technologies**.
+- 📊 Working on ML models, Computer Vision, NLP, and LLM evaluation.
+- 💻 Practicing **Data Structures & Algorithms** and **Competitive Programming**.
 - 📚 Coursework: Advanced Calculus, Linear Algebra, Probability & Stochastic Processes, Introduction to Machine Learning, Signals & Systems, Analog & Digital Electronics.
-
 ---
 
 ## 🧰 Tech Stack
@@ -31,7 +30,7 @@
 <div align="center">
 
 ### Languages & Development
-<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,react,fastapi" />
+<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,react,tailwind,nodejs,expressjs,fastapi" />
 
 ### ML, Deep Learning & GenAI
 <img src="https://skillicons.dev/icons?i=numpy,pytorch,tensorflow,opencv,huggingface" />
@@ -111,15 +110,14 @@ A project space for computer vision experiments and image-based analysis.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SinhaPushkar047&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SinhaPushkar047&layout=compact&theme=github_dark&hide_border=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=SinhaPushkar047&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SinhaPushkar047&layout=compact&theme=github_dark&hide_border=true" />
 
 <img src="https://streak-stats.demolab.com?user=SinhaPushkar047&theme=github-dark-blue&hide_border=true" />
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SinhaPushkar047&theme=github-compact&hide_border=true)](https://github.com/SinhaPushkar047)
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SinhaPushkar047&theme=github-compact&hide_border=true" />
 
 </div>
-
 ---
 
 ## 🏆 Coding Profiles
@@ -131,20 +129,13 @@ A project space for computer vision experiments and image-based analysis.
 
 ---
 
-## 🎯 Campus & Volunteering
-
-- **OJASS — Event Management Volunteer:** Event coordination and on-ground support during the college fest.
-- **Culfest — Public Relations Volunteer:** Supported social media PR activities.
-- **TEDx — Video Editor & Technical Volunteer:** Edited promotional videos and supported on-ground technical operations.
-
----
-
 ## 📬 Connect With Me
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-SinhaPushkar047-181717?style=flat-square&logo=github)](https://github.com/SinhaPushkar047)
 [![Email](https://img.shields.io/badge/Email-sinhapushkar047%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sinhapushkar047@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pushkar_Sinha-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sinhapushkar047/)
 
 <br/>
 
